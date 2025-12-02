@@ -138,6 +138,8 @@ const SellerADDProdut = () => {
 
            <div style={{display:"flex",gap:"50px",justifyContent:"center"}}>
 
+            
+
             <div className={styles.container_1}>
 
               <div className={styles.small_container} style={{marginTop:"40px"}}>

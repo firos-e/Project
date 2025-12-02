@@ -71,6 +71,7 @@ const U_wishlist = () => {
                 className={styles.wishlist_img}
                  onClick={() => handleProductHome(item.Product_ID._id)}
               />
+              
             </span>
 
             {/* Product Details */}
