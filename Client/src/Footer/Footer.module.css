@@ -1,0 +1,123 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.body{
+    width: 100%;
+    height: 50vh;
+    background-color: rgba(128, 128, 128, 0.123);
+    font-family: Arial, Helvetica, sans-serif;
+    border: 0px solid;
+    border-top: 1px solid rgb(174, 171, 171);
+    /* margin-top: 50px; */
+    padding-top: 1px;
+    /* overflow: hidden; */
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* align-items: flex-start; */
+}
+
+.signUpHeadText{
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    font-size: 15px;
+    padding-top: 50px;
+    padding-bottom: 10px;
+    margin-left: -850px;
+}
+
+.signUpWrapper{
+    width: 70%;
+    height: 8vh;
+    border: 0px solid;
+    border-radius: 5px;
+    position: relative;
+    display: flex;
+
+}
+
+.searchBar{
+    width: 100%;
+    height: 8vh;
+    border: 2px solid rgba(128, 128, 128, 0.437);
+    border-radius: 5px;
+    position: relative;
+    z-index: 1;
+    font-size: 13px;
+    outline: none;
+    padding-inline-start: 20px;
+}
+
+.searchWrapper{
+    margin-left: -120px;
+    z-index: 2;
+    display: flex;
+    gap: 20px;
+}
+
+.signBTN{
+    background: none;
+    border: none;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.detailsContainer{
+    width: 100%;
+    height: 20vh;
+    border: 0px solid;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 13px;
+}
+
+.smallContainer{
+    width: 20%;
+    height: 20vh;
+    border: 0px solid;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.contents{
+    color: rgb(100, 99, 99);
+    cursor: pointer;
+}
+
+
+.app_logos{
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.the_line{
+    visibility: hidden;
+    height: 2px;
+    border: 1px solid red;
+    background-color: red;
+}
+
+.contents:hover .the_line{
+    visibility: visible;
+    animation: line_intro 0.5s forwards ease-in-out;
+    transition-delay: 0s;
+}
+
+@keyframes line_intro{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 100%;
+    }
+}

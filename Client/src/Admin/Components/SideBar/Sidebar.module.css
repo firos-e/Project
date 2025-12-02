@@ -1,0 +1,121 @@
+*{margin: 0px;}
+
+.main_container{
+  width: 300px;
+  height: 90vh; /* Ensure full height in Flexbox layout */
+  border-radius: 10px;
+  background-color: rgba(30, 34, 52);
+  box-shadow: 4px 4px 10px black;
+  margin-top: 30px;
+  margin-left: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 10px; /* replace margin-top with padding */
+  overflow: hidden;
+  overflow-y: scroll;
+  overflow-wrap: hidden;
+  scrollbar-width: none;
+}
+
+.heading{
+  position: absolute;
+  font-size: 40px;
+  margin-left: 30px;
+  margin-top: 20px;
+  font-family: 'Gill Sans';
+  color: beige;
+}
+
+.link{
+    border: 0px solid;
+    width: 85%;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    padding-left: 20px;
+    font-weight: bold;
+    font-size: 20px;
+    color: rgba(215, 189, 242, 0.96);
+    font-family: 'Gill Sans';
+    border-radius: 20px;
+    margin-top: 40px;
+   text-decoration: none;
+}
+
+.autoshow{
+  animation: text-appear linear;
+  animation-timing-function: view();
+  animation-range-start: entry 0% cover(99%);
+}
+
+@keyframes text-appear{
+  to{
+    opacity: 0;
+    transform: translateX(-150px);
+  }
+  from{
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
+
+.link:hover{
+    /* font-size: 17px; */
+    color: rgb(176, 42, 244);
+  
+}
+
+.menu_button{
+    position: absolute;
+    background-color: rgba(30, 34, 52);
+    margin-left: 220px;
+    margin-top: 20px;
+   border: none;
+    border-radius: 5px;
+    animation-name: spinning-box;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+
+}
+
+@keyframes spinning-box{
+  0%{
+    transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+  }
+  30%{
+     transform: rotateX(180deg) rotateY(0deg) rotateZ(0deg);
+  }
+  60%{
+     transform: rotateX(180deg) rotateY(180deg) rotateZ(0deg);
+  }
+  100%{
+    transform: rotateX(180deg) rotateY(180deg) rotateZ(180deg);
+  }
+}
+
+
+
+.menu_Square{
+    border: 0px solid;
+    width: 300px;
+    height: 93vh;
+    border-radius: 10px;
+    background-color: rgb(49, 76, 194);
+    box-shadow: 4px 4px 10px black;
+    position: absolute;
+   
+}
+
+.pages_wrapper{
+  width: auto;
+  height: 300px;
+  border: 0px solid white;
+  overflow: hidden;
+  overflow-y: scroll;
+  scrollbar-width: thin;
+}
+
+ 

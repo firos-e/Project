@@ -1,0 +1,12 @@
+
+.main_container{
+    border: 0px solid;
+    border-radius: 10px;
+    width: 1100px;
+    height: 80px;
+    margin-left: 350px;
+    background-color: rgba(30, 34, 52);
+    box-shadow: 4px 4px 10px black; 
+    margin-top: 100px;
+}
+

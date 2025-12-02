@@ -1,0 +1,436 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+.body{
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+    /* background : linear-gradient(to top, white 1%,orange 50%); */
+    background-image: url("/bg_image.png");
+    position: relative;
+    position: fixed;
+    overflow: hidden;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+.navbar{
+    width: 100%;
+    height: 15vh;
+    border: 0px solid white;
+    display: flex;
+    align-items: center;
+}
+
+.site_logo{
+    animation: logo_ani 2s ease-in-out infinite alternate;
+    transform-origin: center;
+}
+
+@keyframes logo_ani {
+    0%{ 
+        transform: rotateZ(0deg) rotateY(0deg);
+    }
+    30%{
+       transform: rotateZ(-30deg) rotateY(0deg);
+    }
+    60%{
+      transform: rotateZ(0deg) rotateY(180deg);
+    }
+    100%{
+      transform: rotateZ(30deg) rotateY(180deg);
+    }
+}
+
+.name{
+    padding: 20px;
+    padding-left: 40px;
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: white;
+}
+
+.sign_up_btn{
+    width: auto;
+    height: 50px;
+    border: none;
+    color: white;
+    font-size: 20px;
+    font-family: cursive;
+    font-weight: bold;
+   cursor: pointer;
+   padding-left: 780px;
+   padding-bottom: 75px;
+   background-color: rgba(255, 166, 0, 0);
+   border: none;
+   margin-top: 50px;
+}
+
+.contact_us_btn{
+    width: auto;
+    height: auto;
+    padding-left: 160px;
+    color: white;
+    font-size: 20px;
+    font-family: cursive;
+    font-weight: bold;
+   cursor: pointer;
+}
+
+.menu_btn{
+    width: 70px;
+    height: 50px;
+    padding-left: 15px;
+    padding-top: 5px;
+    margin-left: 50px; 
+    border-radius: 10px;
+    font-size: 40px;
+    cursor: pointer;
+    box-shadow: 0px 0px 10px orange;
+}
+
+.content_div{
+    width: 85%;
+    height: 80vh;
+    margin-left: 100px;
+    border: 0px solid white;
+    border-radius: 20px;
+   display: flex;
+}
+
+.color_text{
+    padding-top: 30px;
+    font-size: 15px;
+    font-family: cursive;
+    font-weight: bold;
+    color: white;
+}
+
+.shoe_name{
+  border: 0px solid;
+  width: auto;
+    font-size: 70px;
+    font-weight: bold;
+    padding-right: 90px;
+    padding-top: 10px;
+    margin-left: 20px;
+    color: white;
+    text-shadow: 0px 0px 10px white ;
+}
+
+.logos{
+    width: 100px !important;
+    height: 50px;
+    padding-left: 20px;
+}
+
+.description_text{
+    width: auto;
+    height: auto;
+    border: 0px solid white;
+    color: black;
+    font-size: 28px;
+    font-weight: bold;
+    font-family: sans-cursive;
+    padding: 30px;
+}
+
+.buyNow_btn{
+    width: 140px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 100px;
+    margin-top: 20px;
+    padding-left: 5px;
+    padding-top: 15px;
+    cursor: pointer;
+    box-shadow: 0px 0px 8px black;
+}
+
+.buyNow_btn:hover{
+    box-shadow: 0px 0px 25px black;
+}
+
+.image_1{
+    /* object-fit: contain; */
+    border: 1px solid black;
+    width: 800px;
+    height: 500px;
+    margin-left: 100px;
+    margin-top: -70px;
+    border-radius: 20px;
+    transform: rotate(10deg);
+    /* box-shadow: 0px 0px 10px rgb(248, 167, 40); */
+    animation: slide-rotate 2s ease-in-out infinite alternate;
+    transform-origin: center;
+}
+
+.image_1:hover{
+    animation-play-state: paused;
+}
+
+@keyframes slide-rotate {
+  from {
+    transform: scale(.7);
+  }
+  to {
+    transform: scale(.6);
+  }
+}
+
+.image_2{
+    object-fit: contain;
+    border: 2px solid black;
+    width: 100px;
+    height: 400px;
+    margin-left: 100px;
+    margin-top: 10px;
+    border-radius: 20px;
+  
+    animation: slide-rotate_2 2s ease-in-out infinite alternate;
+    transform-origin: center;
+}
+
+@keyframes slide-rotate_2 {
+  from {
+    transform: scale(1);
+   
+
+  }
+  to {
+    transform: scale(.7);
+    
+    
+  }
+}
+
+.image_3{
+    object-fit: contain;
+    border: 2px solid black;
+    width: 100px;
+    height: 400px;
+    margin-left: 100px;
+    margin-top: 10px;
+    border-radius: 20px;
+   
+    animation: slide-rotate_3 2s ease-in-out infinite alternate;
+    transform-origin: center;
+}
+
+@keyframes slide-rotate_3 {
+  from {
+    transform: scale(.8);
+
+    
+  }
+  to {
+    transform: scale(.6);
+
+    
+    
+  }
+}
+
+
+/* code for Login  page */
+
+
+.body_2{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to right, red 0%, black 30%, red 100%);
+    position: relative;
+    overflow: hidden;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    display: flex;
+    justify-content: center;
+}
+
+.main_container{
+  width: 90%;
+  height: 85vh;
+  border: 0px solid;
+  border-radius: 20px;
+  display: flex;
+  margin-top: 50px;
+  box-shadow: 0px 0px 8px black, 0px 0px 8px white;
+}
+
+.shoe_container{
+  width: 70%;
+  height: 85vh;
+  border: 0px solid;
+  display: flex;
+  justify-content: center;
+}
+
+.nike_logo_1{
+  width: 60vw;
+  height: 50vh;
+}
+
+.nike_shoe_4{
+  width: 40vw;
+  height: 60vh;
+  transform: rotateZ(-20deg);
+}
+
+.head_text_1{
+  color: black;
+  font-size:50px;
+  font-family: 'Times New Roman', serif;
+  padding-top: 40px;
+  letter-spacing: 5px;
+  font-weight: none;
+  
+}
+
+.sign_container_1{
+  width: 50%;
+  height: 84vh;
+  border-radius: 10px;
+  border: 0px solid white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgba(255, 0, 0, 0);
+}
+
+.Create_AC_1{
+  width: 160px;
+  height: 50px;
+  cursor: pointer;
+  color: black;
+}
+.Create_AC_1:hover{
+  color: blue;
+}
+
+.forgot_pswd_1{
+  width: 150px;
+  height: 20px;
+  margin-left: 50px;
+  cursor: pointer;
+  color: black;
+}
+.forgot_pswd_1:hover{
+  color: blue;
+}
+
+.login_btn_1{
+  width: 55%;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(to right, black 0%, red 50% , black 100%);
+  color: black;
+  font-weight: bold;
+  font-family: sans-serif;
+  font-size: 20px;
+  text-align: center;
+  margin-top: 40px;
+  /* box-shadow: 0px 0px 8px black; */
+  cursor: pointer;
+}
+
+
+/* ////////////////////////////////    code for Resgister page  */
+
+
+.body_3{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    position: relative;
+    overflow: hidden;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    display: flex;
+    justify-content: center;
+}
+
+.main_container{
+  width: 90%;
+  height: 85vh;
+  /* border: 2px solid black;  */
+  border-radius: 20px;
+  display: flex;
+  margin-top: 50px; 
+  /* box-shadow: 0px 0px 8px white,  0px 0px 8px white inset; */
+}
+
+.shoe_container{
+  width: 60%;
+  height: 85vh;
+  border: 0px solid;
+  display: flex;
+  justify-content: center;
+}
+
+.Addidas_logo{
+  width: 70vw;
+  height: 80vh;
+}
+
+.Addidas_shoe_1{
+  width: 25vw;
+  height: 80vh; 
+  transform: rotateZ(5deg);
+}
+
+.head_text_2{
+  color: white;
+  font-size:50px;
+  font-family: 'Times New Roman', Times, serif;
+  padding-top: 20px;
+}
+
+.sign_container_2{
+  width: 600px;
+  height: 84vh;
+  border-radius: 10px;
+  border: 0px solid white;
+  background-color: rgba(0, 0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.name_field{
+  width: 100%;
+  height: 50px;
+  margin-top: 20px;
+}
+
+.name_field_2{
+  width: 40%;
+  height: 50px;
+  margin-top: 20px;
+}
+
+.login_btn{
+  width: 50%;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(to right, black 0%, white 50% , black 100%);
+  color: black;
+  font-weight: bold;
+  font-family: sans-serif;
+  font-size: 25px;
+  text-align: center;
+  margin-top: 40px;
+  /* box-shadow: 0px 0px 8px white; */
+  cursor: pointer;
+}
+
