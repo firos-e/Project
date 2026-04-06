@@ -90,8 +90,8 @@
 .the_line{
     visibility: hidden;
     height: 2px;
-    border: 1px solid red;
-    background-color: red;
+    border: 1px solid black;
+    background-color: black;
 }
 
 .nav_2_content:hover .the_line{
