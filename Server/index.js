@@ -40,7 +40,7 @@ const upload = multer({ storage: storage });
 app.listen(port, () =>{
     try{
         console.log(`Server is Running on port ${port}`);
-        mongoose.connect("mongodb+srv://firos:.zd9k71n.mongodb.net/db_ebls");
+        mongoose.connect("mongodb+srv://firos:key");
         console.log("DB connected");
     }  
     catch (err){
